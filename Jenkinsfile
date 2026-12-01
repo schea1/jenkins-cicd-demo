@@ -2,7 +2,7 @@ pipeline {
     agent any
     environment {
         WEBEX_TOKEN = credentials('webex-bot-token')
-        WEBEX_ROOM_ID = 'YOUR_WEBEX_ROOM_ID'
+        WEBEX_ROOM_ID = 'Y2lzY29zcGFyazovL3VybjpURUFNOnVzLXdlc3QtMl9yL1JPT00vNjBhMzE5MzAtZWRhZS0xMWYxLTg5NTgtNTczMGE4NjAwMzJi'
     }
     stages {
         stage('Build & Test') {
